@@ -1,0 +1,13 @@
+{
+  "name": "social-wall-app",
+  "version": "1.0.0",
+  "description": "Social Wall Application",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
