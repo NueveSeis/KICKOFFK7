@@ -8,9 +8,4 @@ services:
     envVars:
       - key: NODE_VERSION
         value: 20.0.0
-    disk:
-      name: uploads
-      mountPath: /opt/render/project/src/server/uploads
-      sizeGB: 1
-
 version: "1"
